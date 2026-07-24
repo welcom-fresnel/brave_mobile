@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536591080653",
+    "project_id": "brave-ee47a",
+    "storage_bucket": "brave-ee47a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536591080653:android:5ae4a373d2af6a9dc21d84",
+        "android_client_info": {
+          "package_name": "com.example.brave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGCr3aJ8lqiu6JKxa3MEZixEWGDcwKLeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
